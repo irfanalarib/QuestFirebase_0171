@@ -40,4 +40,4 @@ coroutines-play-services = {model = "org.jetbrains.kotlinx:kotlinx-coroutines-pl
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
-
+google-services = { id = "com.google.gms.google-services", version = "4.6.0" }
